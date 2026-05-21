@@ -46,9 +46,6 @@ The page is organized with sticky navigation links to these sections:
 .
 |-- README.md
 |-- index.html
-`-- data-communication-assignment/
-    |-- README.md
-    `-- index.html
 ```
 
 The root `index.html` is the primary page documented here.
@@ -64,6 +61,15 @@ The root `index.html` is the primary page documented here.
 
 ## Deployment
 
-Because the project is static, it can be deployed with GitHub Pages or any static
-hosting service. For GitHub Pages, publish the repository and set Pages to serve
-from the branch containing `index.html`.
+Because the project is static, it can be deployed on Vercel without a build
+step.
+
+Recommended Vercel settings:
+
+- Framework Preset: `Other`
+- Root Directory: `.`
+- Build Command: leave empty
+- Output Directory: `.`
+
+After importing the GitHub repository into Vercel, every push to `main` will
+trigger a new deployment.
